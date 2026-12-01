@@ -123,9 +123,16 @@ export default function AdminPage() {
             {pendingMaterials.map((item) => (
               <div key={item.id} className="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl flex flex-col justify-between">
                 <div>
-                  <span className="px-3 py-1 rounded-full text-xs font-semibold bg-red-500/10 text-red-400 border border-red-500/20">
-                    {item.subject}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="px-3 py-1 rounded-full text-xs font-semibold bg-red-500/10 text-red-400 border border-red-500/20">
+                      {item.subject}
+                    </span>
+                    {item.is_gtu_prep && (
+                      <span className="px-2.5 py-1 rounded-full text-[10px] font-extrabold bg-blue-500/20 text-blue-300 border border-blue-500/40">
+                        🎯 GTU PREP*
+                      </span>
+                    )}
+                  </div>
                   <h3 className="text-lg font-bold mt-3 text-slate-100">{item.title}</h3>
                   <p className="text-xs text-slate-400 mt-1">Semester: {item.semester}</p>
                   <p className="text-[10px] text-slate-500 mt-2">Uploaded by: {item.uploaded_by}</p>
