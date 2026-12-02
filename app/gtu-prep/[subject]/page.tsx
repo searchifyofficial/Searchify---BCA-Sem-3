@@ -68,11 +68,54 @@ const SUBJECT_DATA: Record<
     dbSubjectMatch: "Operating System",
     impTopics: [
       {
-        unit: "Process, CPU Scheduling & Deadlocks",
+        unit: " Unit 3: Concurrency and Deadlock (25% Weightage — Highest Priority)",
         questions: [
-          "Numerical on FCFS, SJF, Priority, and Round Robin scheduling.",
-          "Four necessary conditions for Deadlock & Banker's Algorithm.",
-          "Paging vs Segmentation in Memory Management.",
+          "What is Deadlock? List the 4 necessary conditions for Deadlock and explain how Deadlock can be prevented and detected.",
+          "Explain the Dining Philosophers Problem with an example and provide its solution using Semaphores/Monitors.",
+          "Explain the Principles of Concurrency in detail (Race condition, Critical Section, Mutual Exclusion).",
+          "Discuss the Readers/Writers Problem and its solution.",
+          "Write a short note on Mutual Exclusion (Hardware support, Semaphores, Monitors, and Message Passing).",
+          "Explain Deadlock Avoidance using Banker's Algorithm.",
+        ],
+      },
+    {
+        unit: "Unit 4: Memory Management and Scheduling (25% Weightage — Highest Priority)",
+        questions: [
+          "Numerical: CPU Scheduling Algorithms (FCFS, SJF, Priority, Round Robin) — Draw Gantt chart and calculate Average Waiting Time & Average Turnaround Time.",
+          "Numerical: Page Replacement Algorithms (FIFO, LRU, Optimal) — Calculate total page faults for a given reference string.",
+          "Discuss Paging and Segmentation in detail. Explain Address Translation in a Paging System with a neat diagram.",
+          "Explain Memory Partitioning (Fixed vs. Dynamic Partitioning — First Fit, Best Fit, Worst Fit) along with Internal & External Fragmentation.",
+          "Define Swapping. What is the need for swapping in an Operating System?",
+          "What is Virtual Memory and Page Fault? Explain Demand Paging and TLB (Translation Lookaside Buffer).",
+        ],
+      },
+    {
+        unit: "Unit 2: Process and Threads Management (20% Weightage — High Priority)",
+        questions: [
+          "What is a Process? Explain the 5-State Process Model with a neat state transition diagram.",
+          "What is a Thread? Explain the difference between Process and Thread, and explain Types of Threads (User-Level vs. Kernel-Level) with diagrams.",
+          "Explain Process Control Block (PCB) in detail with its structure diagram.",
+          "What is the need for Execution of the Operating System? Explain OS execution modes.",
+        ],
+      },
+    {
+        unit: "Unit 5: I/O and File Management (20% Weightage — High Priority)",
+        questions: [
+          "What is RAID? Explain RAID structure and all RAID levels (RAID 0 to RAID 6) with diagrams.",
+          "Explain File Allocation Methods (Contiguous, Linked, Indexed) with advantages and disadvantages.",
+          "What is a Directory Structure? Explain different types of directory structures (Single-level, Two-level, Tree-structured, Acyclic-graph).",
+          "Explain Direct Memory Access (DMA) with a block diagram in detail.",
+          "Discuss I/O Buffering (Single, Double, Circular) and how the OS manages File I/O operations.",
+          "Explain Disk Scheduling Algorithms (FCFS, SSTF, SCAN, C-SCAN) + practice 1 basic numerical.",
+        ],
+      },
+    {
+        unit: "Unit 1: Introduction (10% Weightage — Moderate Priority)",
+        questions: [
+          "Explain the Evolution of Operating Systems (Batch, Multiprogramming, Time-Sharing, Distributed, Real-Time).",
+          "What is an Operating System? Explain the objectives and functions of an OS",
+          "Give the difference between Traditional UNIX Systems and Modern UNIX Systems.",
+          "Write a short note on Fault Tolerance and OS Design Considerations for Multiprocessor & Multicore systems.",
         ],
       },
     ],
@@ -87,20 +130,6 @@ const SUBJECT_DATA: Record<
         questions: [
           "Explain all 5 stages of Design Thinking with a real-life example.",
           "What is Empathy Mapping and Persona creation?",
-        ],
-      },
-    ],
-  },
-  "version-controlling": {
-    title: "Version Controlling",
-    code: "GIT",
-    dbSubjectMatch: "Version Controlling",
-    impTopics: [
-      {
-        unit: "Git & GitHub Workflows",
-        questions: [
-          "Difference between git merge and git rebase.",
-          "Explain git fetch vs git pull, and how to resolve merge conflicts.",
         ],
       },
     ],
