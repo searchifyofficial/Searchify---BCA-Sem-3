@@ -11,57 +11,176 @@ const SUBJECT_DATA: Record<
   }
 > = {
   "computer-networking": {
-    title: "Computer Networking",
-    code: "CN",
-    dbSubjectMatch: "Computer Networking",
-    impTopics: [
-      {
-        unit: "Unit 1 & 2: Fundamentals & Physical/Data Link",
-        questions: [
-          "Compare OSI Reference Model and TCP/IP Protocol Suite with diagram.",
-          "Explain Sliding Window Protocol (Go-Back-N vs Selective Repeat).",
-          "What is CRC (Cyclic Redundancy Check)? Solve with an example.",
-        ],
-      },
-      {
-        unit: "Unit 3 & 4: Network & Transport Layer",
-        questions: [
-          "Difference between IPv4 and IPv6 header formats.",
-          "Explain Distance Vector Routing vs Link State Routing.",
-          "Explain TCP 3-Way Handshake and Congestion Control.",
-        ],
-      },
-    ],
-  },
-  "mathematics-3": {
-    title: "Mathematics - III",
-    code: "MATH-3",
-    dbSubjectMatch: "Mathematics - III",
-    impTopics: [
-      {
-        unit: "Unit 1 & 2: Probability & Distributions",
-        questions: [
-          "Bayes' Theorem conditional probability word problems.",
-          "Binomial, Poisson, and Normal Distribution mean & variance sums.",
-        ],
-      },
-    ],
-  },
-  oopj: {
-    title: "Object Oriented Programming (Java)",
-    code: "OOPJ",
-    dbSubjectMatch: "OOPJ",
-    impTopics: [
-      {
-        unit: "Core Java & OOP Concepts",
-        questions: [
-          "Method Overloading vs Method Overriding with Java code.",
-          "Difference between Abstract Class and Interface.",
-          "Explain try-catch-finally, throw, and throws in Exception Handling.",
-        ],
-      },
-    ],
-  },
+  title: "Computer Networking",
+  code: "CN",
+  dbSubjectMatch: "Computer Networking",
+  impTopics: [
+    {
+      unit: "Unit 3: Data Link Layer & MAC Sublayer (30% Weightage — Highest)",
+      questions: [
+        "ALOHA Protocol: Explain Pure ALOHA and Slotted ALOHA in detail along with their working principles and channel utilization efficiency (Asked in both W2025 & S2026).",
+        "Sliding Window & ARQ Protocols: Explain and compare Stop-and-Wait, Go-Back-N, and Selective Repeat protocols in terms of working, efficiency, and retransmission (Asked in both W2025 & S2026).",
+        "CSMA Protocols: Explain Carrier Sense Multiple Access protocols in detail (1-persistent, non-persistent, p-persistent, CSMA/CD, CSMA/CA).",
+        "Wireless LAN Problems: What are the Hidden Station and Exposed Station problems in wireless networks? Explain their solutions (RTS/CTS).",
+        "Data Link Layer Functions & Error Detection: List the functions of the Data Link Layer and explain Error Detection techniques (Parity, Checksum, and CRC with a worked example).",
+        "IEEE 802.11 & Bluetooth: Write short notes on IEEE 802.11 Architecture / Frame Structure and Bluetooth Architecture.",
+      ],
+    },
+    {
+      unit: "Unit 4: Network Layer & Transport Layer (30% Weightage — Highest)",
+      questions: [
+        "Link State Routing Algorithm: Explain the Link State Routing algorithm in detail with a neat diagram (Asked in both W2025 & S2026).",
+        "IPv4 Classful Addressing: Explain IPv4 Classful Addressing (Classes A, B, C, D, and E) with bit structure, address ranges, and Network/Host ID splits (Asked in both W2025 & S2026).",
+        "Shortest Path Algorithm (Dijkstra's): Explain the Shortest Path Algorithm in detail and demonstrate how it finds the shortest path using a neat diagram.",
+        "Distance Vector Routing & Count-to-Infinity: How is the distance vector table built for each router in Distance Vector Routing? Explain the Count-to-Infinity problem.",
+        "Congestion Control Approaches: Define Congestion Control and explain its approaches in brief (Open-loop vs. Closed-loop, Choke packets, Load shedding, RED).",
+        "Transport Layer Functions & Connection Management: Explain the functions of the Transport Layer and describe TCP Connection Establishment and Release (3-way handshake).",
+      ],
+    },
+    {
+      unit: "Unit 2: Physical Layer (15% Weightage)",
+      questions: [
+        "Guided Transmission Media & Fiber Optics: List and explain Guided Transmission Media (Twisted Pair, Coaxial Cable) and explain the structure and working principle of Fiber Optic Cable with a diagram.",
+        "Multiplexing & Switching: Differentiate between TDM and FDM, and explain Switching along with its types (Circuit, Packet, and Message Switching).",
+        "Wireless Transmission & EM Spectrum: Explain Radio and Microwave transmission with their uses, and draw the Electromagnetic Spectrum with an explanation.",
+        "PSTN: Explain the Public Switched Telephone Network (PSTN) in detail.",
+      ],
+    },
+    {
+      unit: "Unit 5: Application Layer (15% Weightage)",
+      questions: [
+        "Domain Name System (DNS): What is DNS? Explain how it works and describe the hierarchy of DNS servers with a diagram (Asked in both W2025 & S2026).",
+        "WWW & HTTP vs. HTTPS: Explain the World Wide Web (WWW) architecture in detail and differentiate between HTTP and HTTPS.",
+        "Electronic Mail: What is E-mail? Explain E-mail architecture (User Agent, MTA) and types of E-mail formats (RFC 5322, MIME).",
+      ],
+    },
+    {
+      unit: "Unit 1: Introduction & Reference Models (10% Weightage — Mandatory Q.1)",
+      questions: [
+        "OSI Reference Model: Explain the OSI Reference Model in detail and describe the functions of all 7 layers with a neat diagram (Fixed Q.1(b) in both W2025 & S2026).",
+        "Computer Network & Its Categories: Define a Computer Network and explain its categories/types (PAN, LAN, MAN, WAN, Internetworks) in detail (Fixed Q.1(a) in both W2025 & S2026).",
+        "Connection-Oriented vs. Connectionless Services & TCP/IP Model: Differentiate between Connection-Oriented and Connectionless services with suitable examples, and review the TCP/IP Reference Model.",
+      ],
+    },
+  ],
+},
+ "mathematics-3": {
+  title: "Mathematics - III",
+  code: "MATH-3",
+  dbSubjectMatch: "Mathematics - III",
+  impTopics: [
+    {
+      unit: "Unit 1: Linear Algebra for AI (Official: 20% | Actual Trend: ~28–35 Marks)",
+      questions: [
+        "7-Mark Numerical: Find the eigenvalues and eigenvectors of a 2x2 matrix (e.g., A = [[1, 2], [5, 4]] or A = [[2, -1], [-1, 2]]).",
+        "7-Mark Numerical: Find the inverse and transpose of a 2x2 matrix (e.g., [[1, 2], [3, 4]]).",
+        "7-Mark Numerical: Solve a system of two linear equations using Cramer's rule (e.g., 2x - 3y = 15 and x + 5y = -18).",
+        "7-Mark Numerical: Perform matrix operations (2A + 5B, (B + A)^T, A - B) on given 3x3 matrices.",
+        "7-Mark Theory: Explain Singular Value Decomposition (SVD) with a suitable example.",
+        "1-Mark Short: Define Vector, Identity/Unit matrix, and Diagonal matrix; write the full form of SVD.",
+      ],
+    },
+    {
+      unit: "Unit 2: Probability and Statistics (Official: 20% | Actual Trend: ~28–35 Marks)",
+      questions: [
+        "7-Mark Numerical (Bayes' Theorem): Bag I has 4 white & 6 black balls; Bag II has 4 white & 3 black balls. One ball drawn at random is black — find the probability it came from Bag I.",
+        "7-Mark Numerical (Conditional Probability): Given P(A) = 3/10, P(B) = 1/2, and P(B|A) = 2/5, find P(A ∩ B), P(A|B), and P(A ∪ B).",
+        "7-Mark Numerical (Dice Probability): Two dice are tossed; find probability of even sum, sum less than 5, prime sum, sum at least 7, at least one 3, even doublet, or product equal to 6.",
+        "7-Mark Numerical (Statistics): Calculate mean, variance, and standard deviation for ungrouped data (e.g., {5, 7, 9, 11, 13}) and grouped frequency tables (X and f(x)).",
+        "7-Mark Numerical (Law of Large Numbers): A fair six-sided die is rolled repeatedly; determine and explain the expected average value as rolls increase.",
+        "7-Mark Theory: Discuss Bayes' Theorem with formula and proof/steps; differentiate between discrete and continuous probability distribution functions.",
+        "1-Mark Short: State Law of Large Numbers, define independent events, and verify True/False: If X and Y are independent, then E(XY) = E(X)E(Y).",
+      ],
+    },
+    {
+      unit: "Unit 4: Discrete Mathematics and Logic (Official: 20% | Actual Trend: ~21–28 Marks)",
+      questions: [
+        "7-Mark Numerical (Truth Tables): Construct truth tables for compound propositions: (p ∨ ¬q) → (p ∧ q), ((p → q) → r) → s, and (p ∧ (¬q ∨ ¬r)) ⇒ (p ⇒ ¬q).",
+        "7-Mark Numerical (Set Laws & Roster Form): Verify set identities like P ∪ (Q ∩ R) = (P ∪ Q) ∩ (P ∪ R) and convert set-builder notation into roster form.",
+        "7-Mark Numerical (Relations Operations): Given relations R1 and R2, find R1 ∪ R2, R1 ∩ R2, R1 - R2, and R2 - R1.",
+        "7-Mark Numerical (Relation Matrix & Graph): For a relation R = {a ≤ b} on sets A and B, find its directed graph, relation matrix, and inverse relation R⁻¹.",
+        "7-Mark Theory: Discuss the rules of inference for propositional logic with examples; explain reflexive and symmetric properties of a relation.",
+        "1-Mark Short: Find the power set of a 3-element set (e.g., A = {1, 2, 9}); define Universal set and n-ary relations.",
+      ],
+    },
+    {
+      unit: "Unit 3: Calculus and Optimization (Official: 20% | Actual Trend: ~14–21 Marks)",
+      questions: [
+        "7-Mark Theory: Discuss Gradient Descent in brief (algorithm, learning rate, and role in minimizing cost functions).",
+        "7-Mark Theory: Define and discuss Convex Functions in detail with geometric interpretation.",
+        "7-Mark Theory: Discuss the characteristics and applications of Lagrange Multipliers in constrained optimization.",
+        "7-Mark Numerical: Find the derivative of polynomial functions (e.g., d/dx (x^6 + x^3 + 2)).",
+        "7-Mark Numerical: Evaluate roots of a quadratic equation using the quadratic formula (e.g., 2x^2 - 4x - 6 = 0) and solve logarithmic equations (e.g., log₃(x) = log₃(4) + log₃(7)).",
+        "1-Mark Short: What is an optimization problem?",
+      ],
+    },
+    {
+      unit: "Unit 5: Applications and Case Studies (Official: 20% | Actual Trend: ~7–14 Marks)",
+      questions: [
+        "7-Mark Theory: Discuss the applications of mathematics (Linear Algebra, Probability, Calculus, Logic) in Artificial Intelligence.",
+        "7-Mark Theory: \"For probabilistic models, it is mathematically convenient to use {0, 1} as a binary representation.\" Discuss with a suitable example (Bernoulli trials / binary classification).",
+        "7-Mark Theory: Explain how optimization techniques like gradient descent are used in training neural networks.",
+      ],
+    },
+  ],
+},
+ oopj: {
+  title: "Object Oriented Programming (Java)",
+  code: "OOPJ",
+  dbSubjectMatch: "OOPJ",
+  impTopics: [
+    {
+      unit: "Unit 5: Exception Handling, Multithreading & File I/O (25% Weightage — Guaranteed Q.5)",
+      questions: [
+        "Explain Thread Life Cycle with a neat diagram (New, Runnable, Running, Blocked/Waiting, Terminated) — Asked in both W2025 & S2026.",
+        "Explain two ways to create a Thread (extending Thread class vs. implementing Runnable interface) with code.",
+        "Discuss Thread Synchronization (synchronized keyword), Thread Priority, and Inter-Thread Communication (wait(), notify(), notifyAll()).",
+        "What is Exception Handling? Explain try, catch, finally, throw, and throws keywords with an example + Checked vs. Unchecked Exceptions.",
+        "Write a program to create a User-Defined (Custom) Exception (e.g., DivideByZero or InsufficientFundsException).",
+        "Explain File Handling using Java I/O Classes & Stream Class Hierarchy (Byte Stream vs. Character Stream; reading/writing a text file).",
+      ],
+    },
+    {
+      unit: "Unit 4: Inheritance, Packages & Interfaces (25% Weightage — High Priority)",
+      questions: [
+        "Explain Inheritance and its types (Single, Multilevel, Hierarchical) with a complete Java program + role of super keyword.",
+        "Explain Method Overriding with an example + Difference between Compile-Time Polymorphism (Overloading) and Runtime Polymorphism (Overriding / Dynamic Method Dispatch).",
+        "What is an Interface? Explain how to define and implement an interface, use of extends in interfaces, and how Java achieves Multiple Inheritance using Interfaces.",
+        "What is an Abstract Class? Explain with an example + Difference between Abstract Class and Interface.",
+        "What is a Package? Explain steps to create and import a user-defined package + Access Control Modifiers (public, private, protected, default visibility table).",
+      ],
+    },
+    {
+      unit: "Unit 3: Object-Oriented Programming Concepts (20% Weightage)",
+      questions: [
+        "What is a Constructor? Explain its types (Default, Parameterized, and Copy Constructor) with a Java program.",
+        "Explain Method Overloading with an example program (Compile-time polymorphism).",
+        "Explain the usage of keywords: static (variable, method, block), final (variable, method, class), and this (referring to current object, resolving variable shadowing).",
+        "What is a Class and Object? Explain how to create objects and how Java achieves Encapsulation.",
+      ],
+    },
+    {
+      unit: "Unit 2: Building Blocks of the Language (20% Weightage)",
+      questions: [
+        "Explain Type Conversion (Implicit) and Type Casting (Explicit) with examples.",
+        "Explain Operators in Java in detail (Arithmetic, Bitwise, Relational, Logical, Ternary/Conditional).",
+        "Discuss Jump Statements (break, continue, return) and their usage with examples.",
+        "Differentiate between String and StringBuffer classes + common String methods (length(), charAt(), substring(), equals(), concat()).",
+        "Explain Arrays and Types of Arrays (1D and 2D arrays) + Wrapper Classes and Garbage Collection (finalize() / automatic memory management).",
+      ],
+    },
+    {
+      unit: "Unit 1: Introduction to Java (10% Weightage)",
+      questions: [
+        "Explain the features of Java (Platform Independent, Object-Oriented, Robust, Secure, Multithreaded, Portable) — Asked in both W2025 & S2026.",
+        "Explain JVM (Java Virtual Machine) architecture and Bytecode in detail (how Java achieves platform independence).",
+        "Compare Procedure-Oriented Programming (POP) vs. Object-Oriented Programming (OOP) (4–6 key differences in tabular form).",
+        "Explain the basic structure of a Java program with a simple \"Hello World\" example.",
+        "1-Mark Quick Definitions: Full form of JDK, JRE, JVM; role of Object class (superclass of all classes); separators in Java.",
+      ],
+    },
+  ],
+},
   "operating-system": {
     title: "Operating System",
     code: "OS",
@@ -121,19 +240,63 @@ const SUBJECT_DATA: Record<
     ],
   },
   dti: {
-    title: "Design Thinking & Innovation",
-    code: "DTI",
-    dbSubjectMatch: "DTI",
-    impTopics: [
-      {
-        unit: "Design Thinking Phases",
-        questions: [
-          "Explain all 5 stages of Design Thinking with a real-life example.",
-          "What is Empathy Mapping and Persona creation?",
-        ],
-      },
-    ],
-  },
+  title: "Design Thinking & Innovation",
+  code: "DTI",
+  dbSubjectMatch: "DTI",
+  impTopics: [
+    {
+      unit: "Unit 5: Prototyping and Testing [Weightage: 25%]",
+      questions: [
+        "How is user feedback gathered and utilized during the testing stage of a Design Thinking project? (Asked in W2025 & S2026)",
+        "Explain \"Know your failure\" in detail. How does failure contribute to learning and improvement in the Design Thinking process? (Asked in W2025 & S2026)",
+        "How does prototyping contribute to problem-solving and innovation in Design Thinking? Explain its types (Low-fidelity vs. High-fidelity). (Asked in S2026)",
+        "Describe a case study where iterative prototyping and Design Thinking significantly improved a product or service. (Asked in W2025 & S2026)",
+        "Explain concept sketching in detail with its role in early prototyping. (Asked in W2025)",
+        "How to \"Know your product\" in detail during the prototyping and testing phase? (Asked in W2025)",
+      ],
+    },
+    {
+      unit: "Unit 1: Introduction to Design Thinking [Weightage: 20%]",
+      questions: [
+        "What is Design Thinking? Explain its key attributes in detail. (Asked in W2025)",
+        "Explain in detail the four main principles of Design Thinking. Support your answer with suitable examples. (Asked in S2026)",
+        "Explain the models of Design Thinking in detail (Stanford d.school 5-Stage Model and Double Diamond Model). (Asked in W2025)",
+        "Explain the origin and evolution of Design Thinking. (Asked in W2025)",
+        "How is Design Thinking used in business innovation? How do leading companies like IDEO or Apple use Design Thinking to drive user-centered innovation? (Asked in S2026)",
+        "Explain how Design Thinking has been applied to improve healthcare services and the public sector with suitable examples. (Asked in S2026)",
+      ],
+    },
+    {
+      unit: "Unit 2: Empathy and User Research [Weightage: 20%]",
+      questions: [
+        "What is a persona in Design Thinking? List and explain the steps to create a user persona in detail. (Asked in W2025 & S2026)",
+        "What is observation? Explain its different types with suitable examples. (Asked in W2025)",
+        "Why is empathy considered the foundation of Design Thinking? Explain how to \"Know your user\" using empathy mapping and user interviews. (Asked in W2025 & S2026)",
+        "Explain role playing in detail as an empathy and user research technique. (Asked in W2025)",
+        "How can digital tools be used to support empathy research, customer journey mapping, and prototyping in Design Thinking? (Asked in S2026)",
+      ],
+    },
+    {
+      unit: "Unit 4: Ideation Techniques [Weightage: 20%]",
+      questions: [
+        "What is the Six Thinking Hats technique? Explain all six hats and how they improve collaboration and decision-making in teams. (Asked in W2025 & S2026)",
+        "What is brainstorming? Explain its rules and how group brainstorming encourages idea development. (Asked in W2025 & S2026)",
+        "Explain mind mapping in detail with an illustrative diagram. (Asked in W2025)",
+        "Explain the difference between divergent and convergent thinking. Support your answer with suitable examples. (Asked in S2026)",
+        "What is lateral thinking? Explain how it helps in \"Knowing your solutions\" during ideation. (From Syllabus)",
+      ],
+    },
+    {
+      unit: "Unit 3: Defining Problems [Weightage: 15%]",
+      questions: [
+        "Explain \"Know your problem\" in detail. How do you identify and reframe the core problem in Design Thinking? (Asked in W2025)",
+        "What is a Point-of-View (POV) statement in Design Thinking? Explain how it is constructed (User + Need + Insight) and describe its importance in the design process. (Asked in S2026)",
+        "Explain How Might We (HMW) questions in \"Know your problem\" with suitable examples. (Asked in W2025)",
+        "Explain the difference between facts, observations, and insights. Support your answer with suitable examples.",
+      ],
+    },
+  ],
+},
 };
 
 export default async function SubjectPrepPage({
