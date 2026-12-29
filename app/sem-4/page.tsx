@@ -4,6 +4,7 @@ import { useSearchParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import NotificationBell from "@/components/NotificationBell";
+import ExamCountdown from "@/components/ExamCountdown";
 
 const SEM4_SUBJECTS = [
   "All",
@@ -338,14 +339,7 @@ function Sem4Content() {
       <div className="max-w-5xl mx-auto relative z-10">
         {/* Top Countdown Strip */}
         {daysLeft !== null && (
-          <div className="mb-5 px-4 py-2 rounded-xl bg-gradient-to-r from-purple-900/40 via-fuchsia-900/30 to-purple-900/40 border border-purple-500/30 flex items-center justify-between text-[11px]">
-            <span className="text-purple-200 font-semibold">
-              ⏳ BCA Sem 4 Exam Readiness
-            </span>
-            <span className="font-bold text-fuchsia-300">
-              {daysLeft} days left
-            </span>
-          </div>
+          <ExamCountdown />
         )}
 
         {/* Header */}

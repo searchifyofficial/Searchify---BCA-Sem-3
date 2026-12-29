@@ -141,14 +141,24 @@ export default function AdminPage() {
               Review, approve, and manage Semester 3 & Semester 4 uploads
             </p>
           </div>
-          <Link
-            href="/?choose=true"
-            className="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-semibold text-xs border border-slate-700 transition-all"
-          >
-            ← Back to Home
-          </Link>
-        </div>
-
+          </div>
+        <div className="flex items-center gap-2">
+  
+  <Link
+    href="/?choose=true"
+    className="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-semibold text-xs border border-slate-700 transition-all"
+  >
+    ← Back to Home
+  </Link>
+  <Link
+    href="/admin/notifications"
+    className="px-4 py-2 rounded-xl bg-purple-600/20 hover:bg-purple-600/30 text-purple-300 font-bold text-xs border border-purple-500/40 transition-all"
+  >
+    🔔 Push Notifications
+  </Link>
+</div>
+        {/*Now! In the Searchify Sem3 & Sem 4 Students, Use all features Login Now.....*/}
+        
         {/* Inline Toast Banner */}
         {toast && (
           <div
